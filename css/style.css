@@ -362,26 +362,29 @@ section {
   margin-bottom: 0.42em;
 }
 
-.hero .tagline {
+.hero .epigraph {
   font-family: var(--font-display);
   font-style: italic;
   font-weight: 500;
   font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.4;
   color: var(--accent-dark);
-  margin-bottom: 0.9em;
-  max-width: 34rem;
+  margin-bottom: 1.1em;
+  max-width: 40rem;
 }
 
-.hero .lede {
-  font-size: 1.2rem;
+.hero-essay {
+  margin: 1.6em 0 2.3em;
 }
 
-.hero .pull {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.2rem;
-  color: var(--ink);
-  margin: 1.6em 0 2.1em;
+.hero-essay p {
+  color: var(--ink-soft);
+  font-size: 1.06rem;
+  margin-bottom: 1.25em;
+}
+
+.hero-essay p:last-child {
+  margin-bottom: 0;
 }
 
 .hero-actions {
