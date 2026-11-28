@@ -1,6 +1,6 @@
 # The Wonder of Us
 
-Single-page website for Piers's Alexander Technique practice (Interactive Teaching Method), taught at The Merchants House, Totnes. Built for `wonderofus.com`.
+Single-page website for Piers's Alexander Technique practice (Interactive Teaching Method), taught at The Merchants House, Totnes. Live at `thewonderofus.com`.
 
 ## Stack
 
@@ -39,7 +39,7 @@ This is a static site — any static host works. A few easy options:
 - **GitHub Pages**: push to a repo, enable Pages on the `main` branch, root directory.
 - **Cloudflare Pages**: connect the repo, no build command, output directory `/`.
 
-Once deployed, point the `wonderofus.com` domain at the host (this step is separate and not yet done).
+Once deployed, point the `thewonderofus.com` domain at the host (this step is separate and not yet done).
 
 ## Content
 

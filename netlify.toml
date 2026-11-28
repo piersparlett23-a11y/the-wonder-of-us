@@ -1,0 +1,36 @@
+# Static site: no build step; publish the repo root.
+[build]
+  publish = "."
+  command = ""
+
+# Keep working files out of the public site.
+[[redirects]]
+  from = "/reference/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/screenshots/*"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/DESIGN.md"
+  to = "/404"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/package.json"
+  to = "/404"
+  status = 404
+  force = true
