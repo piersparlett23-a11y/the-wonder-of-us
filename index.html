@@ -17,6 +17,7 @@ body{margin:0;background:#EEE8DA}
 a{color:#1B1916}a:hover{color:#4A453D}
 blockquote{margin:0}
 .mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:700px){.cello-art{height:1300px!important;right:-55%!important;bottom:-260px!important}}
 </style>
 <style>details summary{list-style-position:outside} img{max-width:100%} @media (max-width:600px){[style*="max-width:1320px"],[style*="max-width:1100px"]{padding-left:22px!important;padding-right:22px!important} [style*="minmax(480px"]{grid-template-columns:1fr!important} [style*="minmax(420px"]{grid-template-columns:1fr!important}}</style>
 </head>
@@ -182,12 +183,28 @@ blockquote{margin:0}
 
 <section id="cello" style="border-bottom:1px solid #1B1916">
 <div style="max-width:1320px;margin:0 auto;padding:48px 40px 120px">
+<div style="position:relative;overflow:hidden;background:#E3DBC8;border:1px solid #1B1916;padding:clamp(40px,6vw,88px) clamp(24px,5vw,72px)">
+<svg class="cello-art" aria-hidden="true" viewBox="0 -60 400 1000" style="position:absolute;right:-2%;bottom:-300px;height:2000px;width:auto;pointer-events:none;z-index:0" fill="none" stroke="#1B1916" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".13">
+<path d="M200 320 C140 320 95 335 95 390 C95 445 135 470 135 505 C135 540 70 560 70 650 C70 760 130 800 200 800 C270 800 330 760 330 650 C330 560 265 540 265 505 C265 470 305 445 305 390 C305 335 260 320 200 320 Z"/>
+<path d="M200 320 C140 320 95 335 95 390 C95 445 135 470 135 505 C135 540 70 560 70 650 C70 760 130 800 200 800 C270 800 330 760 330 650 C330 560 265 540 265 505 C265 470 305 445 305 390 C305 335 260 320 200 320 Z" transform="translate(200 560) scale(.955) translate(-200 -560)" stroke-width="1"/>
+<rect x="187" y="-60" width="26" height="600" rx="10"/>
+<path d="M150 515 C138 545 165 575 150 605 C140 625 152 640 146 648"/><circle cx="152" cy="512" r="4"/><circle cx="145" cy="652" r="4"/>
+<path d="M250 515 C262 545 235 575 250 605 C260 625 248 640 254 648"/><circle cx="248" cy="512" r="4"/><circle cx="255" cy="652" r="4"/>
+<path d="M168 600 L232 600 L226 582 L174 582 Z"/>
+<path d="M186 660 L214 660 L207 745 L193 745 Z"/>
+<path d="M194 -60 L194 582 L196 660 M198 -60 L198 582 L199 660 M202 -60 L202 582 L201 660 M206 -60 L206 582 L204 660" stroke-width="1"/>
+<path d="M200 800 L200 905"/>
+<g stroke-width="1" opacity=".7"><path d="M110 700 C130 760 170 785 200 788"/><path d="M290 700 C270 760 230 785 200 788"/><path d="M118 400 C125 430 140 450 150 470"/><path d="M282 400 C275 430 260 450 250 470"/></g>
+</svg>
+<div style="position:relative;z-index:1">
 <p class="mono" style="margin:0 0 20px">Working in activity · learning in groups</p>
 <p style="margin:0;font-weight:400;font-size:clamp(60px,9vw,140px);line-height:.92;letter-spacing:-.02em">Bring <i><span id="thing">your cello</span></i>.</p>
 <button type="button" id="next-thing" class="mono" style="cursor:pointer;margin-top:28px;background:transparent;color:#1B1916;border:1px solid #1B1916;padding:14px 18px">Something else ↻</button>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px 72px;margin-top:56px;border-top:1px solid #1B1916;padding-top:36px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:32px 72px;margin-top:56px;border-top:1px solid #1B1916;padding-top:36px">
 <p style="margin:0;font-size:24px">You bring what you do, and we work on it while you do it: singing, playing, speaking, running, typing, scrolling on your phone.</p>
 <p style="margin:0">In a group you learn as much from watching others as from your own turn, because you start to see the same principles everywhere. And it’s fun. Studying something you’re genuinely curious about is one of the more enjoyable things a person can do.</p>
+</div>
+</div>
 </div>
 </div>
 </section>
