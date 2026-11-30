@@ -18,7 +18,7 @@ The page's job: show value, show Piers as an experienced teacher, show that the 
 - No engravings or diagrams for now. One full-width black-and-white photo of Piers teaching. Pencil drawings may be added to the story page later.
 
 ## Pages
-- `index.html`: Hero ("What would your life be like if, in everything you did, you used just enough effort, and no more?") → Who is it for? → The One Thought + "Read Alexander's story" → About Piers → Questions → The Interactive Teaching Method → The Wonder of Us → Bring your cello → "yes, yes, yes!" → Book an Introductory Lesson → footer.
+- `index.html`: Hero ("What would your life be like if, in everything you did, you used just enough effort as was necessary, and no more?") → Who is it for? → The One Thought + "Read Alexander's story" → About Piers → Questions → The Interactive Teaching Method → The Wonder of Us → Bring your cello → "yes, yes, yes!" → Book an Introductory Lesson → footer.
 - `story/index.html`: Alexander's story in ten short chapters, as told in the ITM introductory lecture, with Alexander's words from *The Use of the Self*. Alexander was born in 1869 (not 1855).
 
 ## Rules
